@@ -25,15 +25,18 @@ Private, in daily use (more details in my [portfolio](https://estebandev-portfol
 - **Twitch Clip Finder** (Python, Claude, ffmpeg, Remotion): from a Twitch VOD to vertical clips ready to publish.
 - **Computeck** (NestJS, Drizzle, MySQL, React): inventory, sales and accounting for a computer store.
 - **Picoteo** (React, Supabase): orders, kitchen board and cash register for a food business.
+- **Bella Dama** (Next.js 16, React 19, Supabase, Railway): online clothing catalog with WhatsApp orders, inventory and sales admin, and its own anonymous analytics.
+- **Daily English** (Node.js, Claude, Whisper, Anki): a personal 30-minute-a-day English trainer. It reads my Anki progress, builds a weekly plan from my own mistakes, measures real listening time and corrects what I say with an LLM.
 
 Public:
 
 - [Signal Watcher](https://github.com/EstebanDev08/Signal-Watcher) ([demo](https://prueba-tecnica-kiggu-web.vercel.app)): security-event analysis with AI, built with Clean Architecture (Node.js, TypeScript, Next.js, PostgreSQL).
+- [Form Builder](https://github.com/EstebanDev08/form-builder): drag-and-drop form builder with live preview and stats via magic link (NestJS, Drizzle, React, hexagonal architecture).
 - [Task Tracker CLI](https://github.com/EstebanDev08/task-tracker-cli): task manager built with Clean Hexagonal Architecture.
 
 ## Currently
 
-Improving my English and going deeper into DevOps and cloud-native architectures.
+Building AI agents and automations with Claude (tool use, MCP, background jobs), improving my English every day, and going deeper into cloud-native architectures.
 
 ## Let's connect
 
