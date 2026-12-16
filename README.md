@@ -12,23 +12,22 @@ I'm a backend developer with 3 years at a software consultancy (iProcess). I bui
 - 🤖 **AI-assisted development:** created shared rules and hooks for Claude Code so the team keeps quality high when coding with AI.
 - 🚀 **Delivery:** automated versioning and releases with GitHub Actions across several repositories.
 
-> Client work is private, so my best code isn't public here. I'm happy to walk through it in an interview.
-
 ## Technologies
 
 <img src="https://skillicons.dev/icons?i=nodejs,ts,js,express,nestjs,mysql,postgres,prisma,redis,docker,aws,githubactions,react,python,git,linux&perline=8" alt="Technologies: Node.js, TypeScript, JavaScript, Express, NestJS, MySQL, PostgreSQL, Prisma, Redis, Docker, AWS, GitHub Actions, React, Python, Git, Linux" />
 
-## Personal projects
+## Featured projects
 
-Private, in daily use (more details in my [portfolio](https://estebandev-portfolio.netlify.app)):
+Code for these is private (client work or personal products); each link is a public case study with architecture, decisions and numbers. Happy to walk through the code in an interview.
 
-- **Twitch Clip Finder** (Python, Claude, ffmpeg, Remotion): from a Twitch VOD to vertical clips ready to publish.
-- **Computeck** (NestJS, Drizzle, MySQL, React): inventory, sales and accounting for a computer store.
-- **Picoteo** (React, Supabase): orders, kitchen board and cash register for a food business.
-- **Bella Dama** (Next.js 16, React 19, Supabase, Railway): online clothing catalog with WhatsApp orders, inventory and sales admin, and its own anonymous analytics.
-- **Daily English** (Node.js, Claude, Whisper, Anki): a personal 30-minute-a-day English trainer. It reads my Anki progress, builds a weekly plan from my own mistakes, measures real listening time and corrects what I say with an LLM.
+- **[Twitch Clip Finder](https://github.com/EstebanDev08/clip-finder-case-study)** (Python, Claude, ffmpeg, Remotion): from a Twitch VOD to ready-to-publish vertical clips. Local signals + LLM propose/self-critique + render with automatic QA. ~63k lines, 2,000+ tests.
+- **[Computeck](https://github.com/EstebanDev08/computeck-case-study)** (NestJS, Drizzle, MySQL, React): inventory, sales, store credit and partner-profit accounting for a computer store. Layered domain/app/infrastructure, 200+ tests.
+- **[Picoteo Extremo](https://github.com/EstebanDev08/picoteo-case-study)** (React, Supabase): orders, realtime kitchen board and cash register used daily by a food business. Permissions enforced in Postgres with RLS.
+- **[Marketing IA](https://github.com/EstebanDev08/marketing-ia-case-study)** (TypeScript, Claude, ElevenLabs, Remotion): chain of LLM agents that produces animated short videos, with code validators and a vision-model QA loop.
 
-Public:
+Also: **Bella Dama** (Next.js 16, Supabase: online store with WhatsApp orders and inventory admin) and **Daily English** (Node.js, Claude, Whisper: my own 30-minute-a-day English trainer).
+
+Public code:
 
 - [Signal Watcher](https://github.com/EstebanDev08/Signal-Watcher) ([demo](https://prueba-tecnica-kiggu-web.vercel.app)): security-event analysis with AI, built with Clean Architecture (Node.js, TypeScript, Next.js, PostgreSQL).
 - [Form Builder](https://github.com/EstebanDev08/form-builder): drag-and-drop form builder with live preview and stats via magic link (NestJS, Drizzle, React, hexagonal architecture).
